@@ -1,0 +1,9 @@
+# Lightweight set for running the tests (no torch / sentence-transformers download needed)
+langchain-core>=0.3,<0.4
+langchain-community>=0.3,<0.4
+langchain-text-splitters>=0.3,<0.4
+faiss-cpu>=1.8
+pypdf>=4.0
+python-dotenv>=1.0
+pydantic>=2.7
+pytest>=8.0
